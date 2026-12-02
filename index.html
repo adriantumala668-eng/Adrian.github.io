@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1d1716">
+    <meta name="description" content="A little love note, made just for you.">
+    <title>For My Favorite Person</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <video class="hero__video" autoplay muted loop playsinline aria-hidden="true">
+          <source src="assets/our-film.mp4" type="video/mp4">
+        </video>
+        <canvas class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="hero__shade" aria-hidden="true"></div>
+        <div class="film-grain" aria-hidden="true"></div>
+
+        <header class="topbar">
+          <a class="wordmark" href="#home" aria-label="For my favorite person, home">
+            <span class="wordmark__heart" aria-hidden="true">♥</span>
+            <span>just us</span>
+          </a>
+          <span class="topbar__note">a little note for you <span aria-hidden="true">♥</span></span>
+        </header>
+
+        <div class="hero__content" id="home">
+          <p class="eyebrow"><span class="eyebrow__line"></span> made with all my love</p>
+          <h1 id="hero-title">You make<br>the little things<br><em>feel like magic.</em></h1>
+          <p class="hero__intro">A tiny corner of the world, just for you.</p>
+          <button class="love-link surprise-trigger" type="button">Watch the little surprise <span aria-hidden="true">♥</span></button>
+        </div>
+
+        <div class="hero__footer">
+          <span class="location-note"><span class="status-dot"></span> my favorite place is with you</span>
+          <span class="date-note">ALWAYS &nbsp;·&nbsp; YOURS</span>
+        </div>
+
+        <button class="music-button" type="button" aria-pressed="false" aria-label="Play our song">
+          <span class="music-button__icon" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </span>
+          <span class="music-button__copy">
+            <span class="music-button__title">A song for you</span>
+            <span class="music-button__time">Who Knows &nbsp;·&nbsp; 2:40—3:10</span>
+          </span>
+          <span class="music-button__action">PLAY <span aria-hidden="true">↗</span></span>
+        </button>
+        <audio class="song" preload="metadata">
+          <source src="assets/our-song.mp3" type="audio/mpeg">
+        </audio>
+      </section>
+
+      <div
+        class="surprise"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="note-greeting"
+        aria-hidden="true"
+        tabindex="-1"
+      >
+        <div class="surprise__content">
+          <div class="surprise__scene">
+            <svg class="scene-art" viewBox="0 0 620 280" role="img" aria-labelledby="scene-title scene-description">
+              <title id="scene-title">A little bouquet, just for you</title>
+              <desc id="scene-description">A hand-drawn stick figure gives a pink bouquet to another stick figure.</desc>
+              <rect class="scene-paper" x="1" y="1" width="618" height="278" rx="12"/>
+              <circle cx="92" cy="68" r="31" fill="#f3d9b8" opacity=".58"/>
+              <path d="M44 219 C145 210 206 222 308 216 S490 208 576 219" fill="none" stroke="#d7c6b7" stroke-width="2" stroke-linecap="round"/>
+              <path d="M74 218c8-20 11-27 19-33m-8 22c-14-2-19-9-21-17m25 11c9-8 15-10 23-10" fill="none" stroke="#9eaa83" stroke-width="2" stroke-linecap="round"/>
+              <path d="M543 218c-7-17-10-24-16-29m9 20c12-2 17-8 20-14m-25 9c-9-7-13-8-21-8" fill="none" stroke="#9eaa83" stroke-width="2" stroke-linecap="round"/>
+
+              <g class="stickman stickman--giver" transform="translate(185 94)">
+                <circle class="stickman__head" cx="0" cy="0" r="17"/>
+                <path class="stickman__body" d="M0 18v58"/>
+                <path class="stickman__limb stickman__arm" d="M0 35q18 17 40 18"/>
+                <path class="stickman__limb" d="M0 35q-17 11-25 25"/>
+                <path class="stickman__limb" d="M0 75l-20 30m20-30 20 30"/>
+              </g>
+
+              <g class="stickman stickman--receiver" transform="translate(433 94)">
+                <path class="receiver__hair" d="M-17 2q-2-22 17-22 21 0 19 24l-5-7-5-10q-11 12-26 15z"/>
+                <circle class="stickman__head" cx="0" cy="0" r="16"/>
+                <path class="stickman__body" d="M0 18v58"/>
+                <path class="stickman__limb receiver__arm" d="M0 35q-18 17-38 17"/>
+                <path class="stickman__limb" d="M0 35q17 11 25 25"/>
+                <path class="stickman__limb" d="M0 75l-19 30m19-30 20 30"/>
+                <path class="receiver__smile" d="M-5 5q5 5 10 0"/>
+              </g>
+
+              <g class="bouquet" transform="translate(228 145)">
+                <path class="bouquet__wrap" d="M-19 9 20 2 7 52-6 44z"/>
+                <path class="bouquet__stem" d="M-1 35-13 1m14 37L10-3m-8 43L1-10"/>
+                <g class="bouquet__flower" transform="translate(-14 0)">
+                  <circle cx="0" cy="-7" r="5"/><circle cx="6" cy="-1" r="5"/><circle cx="3" cy="7" r="5"/><circle cx="-5" cy="6" r="5"/><circle cx="-8" cy="-2" r="5"/><circle class="bouquet__center" cx="-1" cy="0" r="3"/>
+                </g>
+                <g class="bouquet__flower bouquet__flower--second" transform="translate(10 -5)">
+                  <circle cx="0" cy="-7" r="5"/><circle cx="6" cy="-1" r="5"/><circle cx="3" cy="7" r="5"/><circle cx="-5" cy="6" r="5"/><circle cx="-8" cy="-2" r="5"/><circle class="bouquet__center" cx="-1" cy="0" r="3"/>
+                </g>
+                <g class="bouquet__flower bouquet__flower--third" transform="translate(1 -14)">
+                  <circle cx="0" cy="-7" r="5"/><circle cx="6" cy="-1" r="5"/><circle cx="3" cy="7" r="5"/><circle cx="-5" cy="6" r="5"/><circle cx="-8" cy="-2" r="5"/><circle class="bouquet__center" cx="-1" cy="0" r="3"/>
+                </g>
+                <path class="bouquet__ribbon" d="M-5 24q7 3 14-1m-8 1-5 8m5-8 7 6"/>
+              </g>
+            </svg>
+          </div>
+          <p class="surprise__caption" aria-live="polite">A little something, just for you.</p>
+          <article class="surprise__letter" aria-hidden="true">
+            <h2 class="surprise__greeting" id="note-greeting">My Baby,</h2>
+            <p class="surprise__message">
+              Like the Avatar brings balance to the world,<br>
+              you bring peace to my heart.<br>
+              Through every storm and every battle,<br>
+              I'd choose you in every lifetime.
+            </p>
+            <button class="surprise__close" type="button">Back to our film <span aria-hidden="true">♥</span></button>
+          </article>
+        </div>
+      </div>
+
+    </main>
+
+    <script>
+      const film = document.querySelector(".hero__video");
+      const filmCanvas = document.querySelector(".hero__canvas");
+      const filmContext = filmCanvas.getContext("2d", { alpha: false });
+      const song = document.querySelector(".song");
+      const musicButton = document.querySelector(".music-button");
+      const musicAction = document.querySelector(".music-button__action");
+      const surpriseTrigger = document.querySelector(".surprise-trigger");
+      const surprise = document.querySelector(".surprise");
+      const bouquet = document.querySelector(".bouquet");
+      const surpriseCaption = document.querySelector(".surprise__caption");
+      const surpriseLetter = document.querySelector(".surprise__letter");
+      const surpriseClose = document.querySelector(".surprise__close");
+      const startAt = 160;
+      const stopAt = 190;
+      const stopMotionFrameInterval = 1000 / 8;
+      let lastFilmFrame = 0;
+
+      function resizeFilmCanvas() {
+        const bounds = filmCanvas.getBoundingClientRect();
+        const pixelRatio = Math.min(window.devicePixelRatio || 1, 1.5);
+        filmCanvas.width = Math.round(bounds.width * pixelRatio);
+        filmCanvas.height = Math.round(bounds.height * pixelRatio);
+      }
+
+      function drawStopMotionFrame(timestamp) {
+        if (
+          timestamp - lastFilmFrame >= stopMotionFrameInterval &&
+          film.readyState >= 2 &&
+          film.videoWidth
+        ) {
+          const scale = Math.min(
+            filmCanvas.width / film.videoWidth,
+            filmCanvas.height / film.videoHeight
+          );
+          const width = film.videoWidth * scale;
+          const height = film.videoHeight * scale;
+          const x = (filmCanvas.width - width) / 2;
+          const y = (filmCanvas.height - height) / 2;
+          filmContext.fillStyle = "#211a19";
+          filmContext.fillRect(0, 0, filmCanvas.width, filmCanvas.height);
+          filmContext.drawImage(film, x, y, width, height);
+          lastFilmFrame = timestamp;
+        }
+        window.requestAnimationFrame(drawStopMotionFrame);
+      }
+
+      film.addEventListener("loadedmetadata", resizeFilmCanvas);
+      window.addEventListener("resize", resizeFilmCanvas);
+      resizeFilmCanvas();
+      window.requestAnimationFrame(drawStopMotionFrame);
+
+      function updateMusicButton(isPlaying) {
+        musicButton.setAttribute("aria-pressed", String(isPlaying));
+        musicButton.setAttribute("aria-label", isPlaying ? "Pause our song" : "Play our song");
+        musicAction.innerHTML = isPlaying
+          ? 'PAUSE <span aria-hidden="true">Ⅱ</span>'
+          : 'PLAY <span aria-hidden="true">↗</span>';
+      }
+
+      async function playSongFromCue() {
+        try {
+          if (song.readyState === 0) {
+            await new Promise((resolve, reject) => {
+              song.addEventListener("loadedmetadata", resolve, { once: true });
+              song.addEventListener("error", reject, { once: true });
+            });
+          }
+          song.currentTime = startAt;
+          await song.play();
+          updateMusicButton(true);
+          surpriseCaption.textContent = "Now, our little song. I love you.";
+        } catch (error) {
+          console.error("Could not play the song from the requested cue:", error);
+          surpriseCaption.textContent = "Your song is ready—tap the music button to play it.";
+        }
+      }
+
+      surpriseTrigger.addEventListener("click", () => {
+        surprise.classList.add("surprise--active");
+        surprise.setAttribute("aria-hidden", "false");
+        surprise.focus();
+        bouquet.classList.remove("bouquet--passing");
+        void bouquet.getBoundingClientRect();
+        bouquet.classList.add("bouquet--passing");
+      });
+
+      bouquet.addEventListener("animationend", (event) => {
+        if (event.animationName !== "bouquet-pass") return;
+        playSongFromCue();
+        surprise.classList.add("surprise--letter");
+        surpriseLetter.setAttribute("aria-hidden", "false");
+        surpriseClose.focus();
+      });
+
+      function closeSurprise(clearPageText) {
+        surprise.classList.remove("surprise--active", "surprise--letter");
+        surprise.setAttribute("aria-hidden", "true");
+        surpriseLetter.setAttribute("aria-hidden", "true");
+        if (clearPageText) {
+          document.body.classList.add("quiet-mode");
+        }
+        surpriseTrigger.focus();
+      }
+
+      surpriseClose.addEventListener("click", () => closeSurprise(true));
+
+      document.addEventListener("keydown", (event) => {
+        if (!surprise.classList.contains("surprise--active")) return;
+        if (event.key === "Escape") {
+          closeSurprise();
+        } else if (event.key === "Tab") {
+          event.preventDefault();
+          if (surprise.classList.contains("surprise--letter")) {
+            surpriseClose.focus();
+          }
+        }
+      });
+
+      musicButton.addEventListener("click", async () => {
+        if (song.paused) {
+          try {
+            if (song.currentTime < startAt || song.currentTime >= stopAt) {
+              song.currentTime = startAt;
+            }
+            await song.play();
+            updateMusicButton(true);
+          } catch (error) {
+            console.error("Could not play the song:", error);
+          }
+        } else {
+          song.pause();
+          updateMusicButton(false);
+        }
+      });
+
+      song.addEventListener("timeupdate", () => {
+        if (song.currentTime >= stopAt) {
+          song.currentTime = startAt;
+        }
+      });
+
+      song.addEventListener("pause", () => updateMusicButton(false));
+      song.addEventListener("play", () => updateMusicButton(true));
+    </script>
+  </body>
+</html>
